@@ -3,6 +3,6 @@
 # (`rust-version` in Cargo.toml). CI fails if the three disagree. Upgrading Rust means changing
 # all three in one commit (Dependabot doesn't touch the Rust image).
 [toolchain]
-channel = "1.99.1"
+channel = "1.100.0"
 components = ["clippy", "rustfmt"]
 profile = "minimal"
