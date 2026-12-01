@@ -5,7 +5,7 @@
 # Multi-arch by cross-compiling: the build stage always runs on the build machine's own
 # architecture ($BUILDPLATFORM) and compiles for $TARGETARCH with Debian's cross toolchain.
 # The final stage only copies the binary, so no emulation (QEMU) is needed for any target.
-FROM --platform=$BUILDPLATFORM rust:1.99.1-slim-trixie AS build
+FROM --platform=$BUILDPLATFORM rust:1.100.0-slim-trixie AS build
 ARG TARGETARCH
 WORKDIR /src
 RUN set -eu; \
